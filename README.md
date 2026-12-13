@@ -6,7 +6,7 @@ The completed film preserves the approved Rainbell III opening and continues thr
 
 **[Download the complete film](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/Shandao-Film.mp4)** · **[Download everything as a ZIP](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/Shandao-Exports-v1.0.0.zip)**
 
-This repository and its releases are private. Sign into an authorized GitHub account to access the downloads.
+This repository and its releases are public. The film and individual scenes can be downloaded without a GitHub account.
 
 ## Individual scenes
 
@@ -27,7 +27,7 @@ Rendering took **3 h 18 min 45 s** on the authorized six-core CPU allocation. Al
 
 The supplied mountain set has visible cloud-plane boundaries in two wide views; these are documented in the report and preserved in this faithful take. Audio was checked numerically; the loop-review movie is available for listening.
 
-The [complete production kit](Shandao-Complete/README.md) contains editable packed scenes, source scripts, original score and storyboards. Production used Blender 4.5.17 LTS, 12 fixed samples, no denoising, one renderer and six CPU threads. No shared server settings were changed. Verified PNG recovery sequences remain on the Mac and authorized server; large final media are stored as private release attachments rather than Git blobs.
+The [complete production kit](Shandao-Complete/README.md) contains editable packed scenes, source scripts, original score and storyboards. Production used Blender 4.5.17 LTS, 12 fixed samples, no denoising, one renderer and six CPU threads. No shared server settings were changed. Verified PNG recovery sequences remain on the Mac and authorized server; large final media are stored as release attachments rather than Git blobs.
 
 The local delivery folder is `Shandao-Exports` beside this README. The original Downloads kits are intact. This video project is separate from the interactive shāndào/Maomao website.
 
