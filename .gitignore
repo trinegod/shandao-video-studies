@@ -1,3 +1,19 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# Local tools, transfer archives, and recoverable frame caches
+.tools/
+production/kit-transfer.tar.gz
+production/storyboard/
+Shandao-Complete/out/
+Shandao-Complete/out-*/
+Shandao-Complete/test12/
+Shandao-Complete/test24/
+Shandao-Complete/loop-alignment/
+
+# Final media are backed up as private release assets, not Git blobs
+Shandao-Exports/
+production/release/
+production/collection.lock
+production/review/completed/

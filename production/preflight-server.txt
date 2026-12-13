@@ -1,0 +1,31 @@
+ACCOUNT uid=1001(steve) gid=1001(steve) groups=1001(steve),100(users)
+
+BLENDER Blender 4.5.17 LTS
+Python 3.12.3
+/usr/bin/tmux
+
+EXISTING BLENDER PROCESSES
+
+ALLOCATED LIMITS
+cpu.max=600000 100000
+memory.max=25769803776
+memory.current=194568192
+memory.peak=1183670272
+memory.swap.max=0
+pids.max=512
+pids.current=13
+memory.events=low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+
+STORAGE
+Filesystem        1B-blocks       Used    Available Use% Mounted on
+/dev/sda1      373317672960 6620160000 366680735744   2% /
+
+CPU
+Model name:                              AMD EPYC 7282 16-Core Processor
+
+OPTIONAL FINISHING

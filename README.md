@@ -1,32 +1,36 @@
-# Shāndào video studies
+# shāndào 山道 — The Red Leaf
 
-Rainbell III is preserved here as the baseline for the next Maomao/Shāndào environment studies. Work is waiting for Steven's instructions for four further scenes. Do not start additional renders from this saved checkpoint without those instructions.
+**Six studies · 84 seconds · 2,016 frames · 24 fps · 1080 × 1920**
 
-## Saved locally
+The completed film preserves the approved Rainbell III opening and continues through the apothecary, crossing, keeper, Afterimage and modeled mountain finale. The original soundtrack, cinematic light transitions and return-to-opening loop are included.
 
-- [Complete supplied Rainbell Mac kit](Rainbell-Mac/START-HERE.md), including the packed Blender scene, audio, render scripts, and original reference images.
-- [New server-rendered frame 121](Rainbell-Mac/results/rainbell-v3-20261213T035332Z-50230/blue-0121.png).
-- [Original reference frame 121](Rainbell-Mac/reference/Frame-121.png).
-- [Comparison and performance report](reports/rainbell-frame-121/comparison.md), with timing, resource checks, pixel metrics, and Blender log.
-- [Nicholas's setup guide](docs/steve-blender-server-setup-mac.md).
-- [Copy verification manifest](reports/rainbell-frame-121/preservation-manifest.json).
+**[Download the complete film](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/Shandao-Film.mp4)** · **[Download everything as a ZIP](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/Shandao-Exports-v1.0.0.zip)**
 
-The provided kit did **not** contain a finished animation/video file. This session rendered exactly one still image; it did not create an MP4. Steven's existing finished video will need to be identified or supplied before it can be preserved here.
+This repository and its releases are private. Sign into an authorized GitHub account to access the downloads.
 
-The original files in Downloads are intact. No SSH private key, passphrase, account password, or Tailscale invitation is included in this repository.
+## Individual scenes
 
-## Verified server result
+| Scene | Length | Video |
+|---|---:|---|
+| 01 Rainbell III | 12 s | [Download MP4](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/01-Rainbell-III.mp4) |
+| 02 The Apothecary | 12 s | [Download MP4](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/02-Apothecary.mp4) |
+| 03 The Crossing | 12 s | [Download MP4](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/03-Crossing.mp4) |
+| 04 The Keeper | 12 s | [Download MP4](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/04-Keeper.mp4) |
+| 05 Afterimage | 12 s | [Download MP4](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/05-Afterimage.mp4) |
+| 06 Beyond the Mountain | 24 s | [Download MP4](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/06-Beyond-the-Mountain.mp4) |
 
-The existing Shandao SSH key connected successfully through Tailscale. Blender 4.5.17 LTS rendered frame 121 at 1080 × 1920, Cycles CPU, six threads, and 12 samples. The frame render/save took 12.636 seconds; the Blender process took 13.541 seconds. All six packed maps loaded and the downloaded checksums passed.
+[Four-second loop review](https://github.com/trinegod/shandao-video-studies/releases/download/v1.0.0/Loop-check.mp4) · [Release files and checksums](https://github.com/trinegod/shandao-video-studies/releases/tag/v1.0.0)
 
-The server enforces a six-CPU quota, 24 GiB memory, zero swap, and 512 tasks (processes and threads). The account's observed memory peak after the test was about 1.10 GiB. No shared server settings were changed. No other render was started or queued by this session.
+## Validation and source
 
-The 288-frame, 12-second animation would take roughly 61–65 minutes by simple single-frame extrapolation at these settings, excluding transfers and video assembly. This is not a full-animation benchmark or a demonstrated speedup over Steven's Mac.
+Rendering took **3 h 18 min 45 s** on the authorized six-core CPU allocation. All new frames passed transfer/integrity checks; all eight delivered/review videos passed full decoding and format/timing verification. Standalone Rainbell III is byte-identical to the supplied master. See the [validation and timing report](production/validation-report.md).
 
-## GitHub status at preservation
+The supplied mountain set has visible cloud-plane boundaries in two wide views; these are documented in the report and preserved in this faithful take. Audio was checked numerically; the loop-review movie is available for listening.
 
-This folder was an empty local Git repository with no commits or remote configured. The preserved study is being recorded in local Git only. It has not been uploaded to GitHub, and no GitHub repository was created.
+The [complete production kit](Shandao-Complete/README.md) contains editable packed scenes, source scripts, original score and storyboards. Production used Blender 4.5.17 LTS, 12 fixed samples, no denoising, one renderer and six CPU threads. No shared server settings were changed. Verified PNG recovery sequences remain on the Mac and authorized server; large final media are stored as private release attachments rather than Git blobs.
 
-## Next work
+The local delivery folder is `Shandao-Exports` beside this README. The original Downloads kits are intact. This video project is separate from the interactive shāndào/Maomao website.
 
-Keep the current scene as the established visual reference. Wait for Steven's four scene briefs and any accompanying files before changing the artwork or starting a render. The proposed apothecary interior was a discussion idea; it is not a prepared next-scene kit.
+## Earlier Rainbell checkpoint
+
+The [original Rainbell Mac kit](Rainbell-Mac/START-HERE.md) and [initial server-frame comparison](reports/rainbell-frame-121/comparison.md) are preserved for reference. The later Shandao-Complete kit supplied the approved opening movie and all five follow-up scenes. SSH private keys, passwords and Tailscale invitations are not project assets.

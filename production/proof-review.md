@@ -1,0 +1,11 @@
+# Proof review
+
+All 38 proof/detail/boundary PNGs passed CRC, decompression, dimensions and manifest-hash validation. The original opening MP4 passed full decode verification.
+
+Main and independent visual review found no material mismatch in the static proofs against the supplied storyboard and detail references. Bottle rim/leaf, window corners/parcel, cat paws/contact, Maomao eye/glass/hand/hair, and train/bridge geometry are intact. Native frame 06/0078 shows seven main veins. The 109/110 junction is registered while retaining the intended amber channels within blue terrain. The source's F327 is the under-track lens cut; later frames rise above the roof. The ribbon and bell sightline is intact.
+
+The comparison-only 06/F577 camera matrix exactly matches Rainbell F1, including 29.5 mm lens, 36 mm sensor, vertical fit and zero shifts. Rendered RGB mean absolute difference is 0.00000981 out of 255. This is alignment evidence; F577 stays outside production/encoding. The final one-frame camera displacement and opening first displacement differ in magnitude (source easing), so normal-speed loop motion remains a playback check rather than claiming exact velocity equality.
+
+All 48 matched motion-trial frames passed integrity checks. Independent review inspected all eight paired source-cadence frames for Studies 03 and 05 and the 24-sample Study 06 set; primary review inspected all eight baseline Study 06 frames. Window borders, glass highlights, eye/hair, train windows, rails and wires remained intact. No material visible gain justified 24 samples, so all studies retain 12. This was sequential decoded-frame review, not human real-time playback. Final film checks must include the cat blink, character reflection, train/arch passage, 60-second cut and loop seam. Static proofs do not establish temporal quality.
+
+Steven clarified via screenshots that the earlier complete GPT film was a 432 × 768, 2–3-sample preview at 24 fps. The production target is 1080 × 1920 (6.25 times the pixels), using the selected 12 fixed samples. This establishes the stated resolution/sampling upgrade; the exact earlier full preview file was not supplied for direct pixel comparison. The approved Rainbell opening already exists at production resolution and is reused.

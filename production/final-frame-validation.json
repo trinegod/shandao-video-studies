@@ -1,0 +1,66 @@
+{
+  "validated_frames": 1728,
+  "png_bytes": 7098219698,
+  "studies": [
+    {
+      "study": "02",
+      "frames": 288,
+      "png_bytes": 860702200,
+      "proof_frame": 188,
+      "matches_proof_pixels": true,
+      "proof_mean_absolute_rgb_difference": 0.0,
+      "proof_max_rgb_difference": 0,
+      "logged_frames": 288,
+      "logged_render_seconds": 1157.262,
+      "median_frame_seconds": 3.6
+    },
+    {
+      "study": "03",
+      "frames": 288,
+      "png_bytes": 851993277,
+      "proof_frame": 81,
+      "matches_proof_pixels": true,
+      "proof_mean_absolute_rgb_difference": 0.0,
+      "proof_max_rgb_difference": 0,
+      "logged_frames": 288,
+      "logged_render_seconds": 869.847,
+      "median_frame_seconds": 2.8895
+    },
+    {
+      "study": "04",
+      "frames": 288,
+      "png_bytes": 976435808,
+      "proof_frame": 162,
+      "matches_proof_pixels": true,
+      "proof_mean_absolute_rgb_difference": 0.0,
+      "proof_max_rgb_difference": 0,
+      "logged_frames": 288,
+      "logged_render_seconds": 809.507,
+      "median_frame_seconds": 2.5095
+    },
+    {
+      "study": "05",
+      "frames": 288,
+      "png_bytes": 818639069,
+      "proof_frame": 244,
+      "matches_proof_pixels": true,
+      "proof_mean_absolute_rgb_difference": 0.0,
+      "proof_max_rgb_difference": 0,
+      "logged_frames": 288,
+      "logged_render_seconds": 689.902,
+      "median_frame_seconds": 2.424
+    },
+    {
+      "study": "06",
+      "frames": 576,
+      "png_bytes": 3590449344,
+      "proof_frame": 326,
+      "matches_proof_pixels": true,
+      "proof_mean_absolute_rgb_difference": 0.0,
+      "proof_max_rgb_difference": 0,
+      "logged_frames": 576,
+      "logged_render_seconds": 8387.337,
+      "median_frame_seconds": 13.256499999999999
+    }
+  ]
+}

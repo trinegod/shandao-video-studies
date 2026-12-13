@@ -1,0 +1,29 @@
+{
+  "jobs": {
+    "02": {
+      "frames": 288,
+      "complete": true
+    },
+    "03": {
+      "frames": 288,
+      "complete": true
+    },
+    "04": {
+      "frames": 288,
+      "complete": true
+    },
+    "05": {
+      "frames": 288,
+      "complete": true
+    },
+    "06": {
+      "frames": 576,
+      "complete": true
+    }
+  },
+  "exit": 0,
+  "memory_current": 3857850368,
+  "memory_peak": 5143089152,
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+  "checked_at": "2026-12-13T09:04:36.629994+00:00"
+}

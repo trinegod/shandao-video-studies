@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "jobs": [
+    {
+      "folder": "/Users/stevenadkins/Documents/ChatGPT/Shandao Video studies/Shandao-Complete/out/master/06",
+      "study": "06",
+      "mode": "master",
+      "frames": 576,
+      "samples": 12,
+      "bytes": 3590449344,
+      "largest_frame_bytes": 6233419
+    }
+  ],
+  "validated_frames": 576
+}

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "jobs": [
+    {
+      "folder": "Shandao-Complete/out-boundaries/proof/05",
+      "study": "05",
+      "mode": "proof",
+      "frames": 5,
+      "samples": 12,
+      "bytes": 14378962,
+      "largest_frame_bytes": 3015688
+    },
+    {
+      "folder": "Shandao-Complete/out-boundaries/proof/06",
+      "study": "06",
+      "mode": "proof",
+      "frames": 8,
+      "samples": 12,
+      "bytes": 49867352,
+      "largest_frame_bytes": 6233419
+    }
+  ],
+  "validated_frames": 13
+}

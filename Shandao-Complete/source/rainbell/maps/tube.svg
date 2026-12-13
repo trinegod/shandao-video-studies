@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="n" viewBox="0 0 156 375">
+<title id="n">山道</title>
+<defs>
+ <linearGradient id="case"><stop stop-color="#020722"/><stop offset=".055" stop-color="#3167ab"/><stop offset=".1" stop-color="#081338"/><stop offset=".38" stop-color="#182143"/><stop offset=".42" stop-color="#4f5e9a"/><stop offset=".49" stop-color="#121739"/><stop offset=".64" stop-color="#000e34"/><stop offset=".79" stop-color="#353f86"/><stop offset="1" stop-color="#00061b"/></linearGradient>
+ <linearGradient id="pink"><stop stop-color="#ffdde9"/><stop offset=".03" stop-color="#ff4197"/><stop offset=".09" stop-color="#ff037f"/><stop offset=".5" stop-color="#f82795"/><stop offset=".84" stop-color="#fe078b"/><stop offset=".93" stop-color="#ff308b"/><stop offset=".99" stop-color="#ffb3dc"/><stop offset="1" stop-color="#cc017a"/></linearGradient>
+ <pattern id="rib" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M1 0V7" stroke="#ffe7f9" opacity=".16"/><path d="M3 0V7" stroke="#720044" opacity=".15"/></pattern>
+</defs>
+<path fill="#07051e" stroke="#020011" stroke-width="5" d="M101 45h55v15h-55zM101 302h55v15h-55z"/>
+<path d="M101 46h55M101 304h55" stroke="#e60476" stroke-width="4"/>
+<path d="M11 10 L25 2H135V359L124 373H11Z" fill="#04091b" stroke="#020111" stroke-width="3"/>
+<rect x="3" y="9" width="122" height="363" rx="7" fill="url(#case)" stroke="#06041b" stroke-width="5"/>
+<rect x="10" y="33" width="108" height="314" rx="4" fill="url(#pink)" stroke="#ab0053" stroke-width="6"/>
+<rect x="10" y="33" width="108" height="314" rx="4" fill="url(#rib)" stroke="#ffc5eb" stroke-width="2.8"/>
+<path d="M19 260V49L22 43L44 41M109 146V317L105 337L79 339" fill="none" stroke="#fff5f8" stroke-width="3" opacity=".88"/>
+<path d="M2 27L121 25M122 351L5 354M126 25V347" fill="none" stroke="#ff49ab" stroke-width="3"/>
+<path d="M6 14H101M9 368H119" stroke="#6ca7df" stroke-width="2"/>
+<g fill="#050b30" fill-rule="evenodd" transform="translate(21 77) scale(1.04 1.33)">
+    <path id="mountain" d="M3 17H17V59H34V2H48V59H65V17H79V78H65V72H17V78H3Z"/>
+    <g id="path" transform="translate(0 89)">
+      <path d="M2 10L9 1L24 15L16 24ZM0 31H22V57Q28 64 39 64H83L80 76H39Q22 76 16 68L4 79L0 66L10 58V43H0Z"/>
+      <path d="M30 1H43L48 10H58L63 1H77L70 10H82V19H58L56 23H78V60H28V23H44L46 19H24V10H35ZM40 31V34H66V31ZM40 40V43H66V40ZM40 49V52H66V49Z"/>
+    </g>
+</g>
+</svg>

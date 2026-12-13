@@ -1,0 +1,8 @@
+# Preserve creative source/media bytes and avoid textual diffs for binary assets.
+*.blend binary
+*.pdf binary
+*.mp4 binary
+*.m4a binary
+*.png binary
+*.jpg binary
+*.jpeg binary

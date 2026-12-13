@@ -1,0 +1,47 @@
+{
+  "baseline_samples": 12,
+  "threads": 6,
+  "studies": [
+    {
+      "study": "02",
+      "detail_frame_seconds": 2.946,
+      "production_frames": 288,
+      "linear_estimate_minutes": 14.14,
+      "detail_png_bytes": 3182965
+    },
+    {
+      "study": "03",
+      "detail_frame_seconds": 3.515,
+      "production_frames": 288,
+      "linear_estimate_minutes": 16.87,
+      "detail_png_bytes": 3282413
+    },
+    {
+      "study": "04",
+      "detail_frame_seconds": 2.673,
+      "production_frames": 288,
+      "linear_estimate_minutes": 12.83,
+      "detail_png_bytes": 3758567
+    },
+    {
+      "study": "05",
+      "detail_frame_seconds": 2.522,
+      "production_frames": 288,
+      "linear_estimate_minutes": 12.11,
+      "detail_png_bytes": 2883178
+    },
+    {
+      "study": "06",
+      "detail_frame_seconds": 14.891,
+      "production_frames": 576,
+      "linear_estimate_minutes": 142.95,
+      "detail_png_bytes": 6233419
+    }
+  ],
+  "baseline_estimate_minutes": 198.9,
+  "conservative_frame_storage_bytes": 10771348032,
+  "planned_free_space_requirement_gb": 15,
+  "server_free_bytes_preflight": 366680735744,
+  "local_available_gib_preflight": 527,
+  "caveat": "Single representative frame per study; frame complexity, shared CPU load, I/O, transfer and local assembly can change total time."
+}

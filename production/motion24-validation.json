@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "jobs": [
+    {
+      "folder": "Shandao-Complete/test24/motion/03",
+      "study": "03",
+      "mode": "motion",
+      "frames": 8,
+      "samples": 24,
+      "bytes": 25825869,
+      "largest_frame_bytes": 3243306
+    },
+    {
+      "folder": "Shandao-Complete/test24/motion/05",
+      "study": "05",
+      "mode": "motion",
+      "frames": 8,
+      "samples": 24,
+      "bytes": 22891784,
+      "largest_frame_bytes": 2864416
+    },
+    {
+      "folder": "Shandao-Complete/test24/motion/06",
+      "study": "06",
+      "mode": "motion",
+      "frames": 8,
+      "samples": 24,
+      "bytes": 49867352,
+      "largest_frame_bytes": 6233419
+    }
+  ],
+  "validated_frames": 24
+}

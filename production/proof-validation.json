@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "jobs": [
+    {
+      "folder": "Shandao-Complete/out/detail/02",
+      "study": "02",
+      "mode": "detail",
+      "frames": 1,
+      "samples": 12,
+      "bytes": 3182965,
+      "largest_frame_bytes": 3182965
+    },
+    {
+      "folder": "Shandao-Complete/out/detail/03",
+      "study": "03",
+      "mode": "detail",
+      "frames": 1,
+      "samples": 12,
+      "bytes": 3282413,
+      "largest_frame_bytes": 3282413
+    },
+    {
+      "folder": "Shandao-Complete/out/detail/04",
+      "study": "04",
+      "mode": "detail",
+      "frames": 1,
+      "samples": 12,
+      "bytes": 3758567,
+      "largest_frame_bytes": 3758567
+    },
+    {
+      "folder": "Shandao-Complete/out/detail/05",
+      "study": "05",
+      "mode": "detail",
+      "frames": 1,
+      "samples": 12,
+      "bytes": 2883178,
+      "largest_frame_bytes": 2883178
+    },
+    {
+      "folder": "Shandao-Complete/out/detail/06",
+      "study": "06",
+      "mode": "detail",
+      "frames": 1,
+      "samples": 12,
+      "bytes": 6233419,
+      "largest_frame_bytes": 6233419
+    },
+    {
+      "folder": "Shandao-Complete/out/proof/02",
+      "study": "02",
+      "mode": "proof",
+      "frames": 2,
+      "samples": 4,
+      "bytes": 1896721,
+      "largest_frame_bytes": 978135
+    },
+    {
+      "folder": "Shandao-Complete/out/proof/03",
+      "study": "03",
+      "mode": "proof",
+      "frames": 2,
+      "samples": 4,
+      "bytes": 1853108,
+      "largest_frame_bytes": 992651
+    },
+    {
+      "folder": "Shandao-Complete/out/proof/04",
+      "study": "04",
+      "mode": "proof",
+      "frames": 3,
+      "samples": 4,
+      "bytes": 3135469,
+      "largest_frame_bytes": 1113639
+    },
+    {
+      "folder": "Shandao-Complete/out/proof/05",
+      "study": "05",
+      "mode": "proof",
+      "frames": 2,
+      "samples": 4,
+      "bytes": 1834582,
+      "largest_frame_bytes": 955534
+    },
+    {
+      "folder": "Shandao-Complete/out/proof/06",
+      "study": "06",
+      "mode": "proof",
+      "frames": 11,
+      "samples": 4,
+      "bytes": 17153048,
+      "largest_frame_bytes": 1559368
+    }
+  ],
+  "validated_frames": 25
+}

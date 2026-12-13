@@ -1,0 +1,16 @@
+{
+  "local_kit": "/Users/stevenadkins/Documents/ChatGPT/Shandao Video studies/Shandao-Complete",
+  "server_job": "/home/steve/renders/shandao-complete-20261213T052447Z-27956c",
+  "host": "steve@100.77.5.18",
+  "ssh_key_path": "/Users/stevenadkins/.ssh/id_ed25519_shandao",
+  "status": "render and local delivery verified",
+  "render_samples": 12,
+  "threads": 6,
+  "exports": "/Users/stevenadkins/Documents/ChatGPT/Shandao Video studies/Shandao-Exports",
+  "github_repository": "trinegod/shandao-video-studies",
+  "github_visibility": "private",
+  "sample_decision": "12 fixed samples across all five studies; no material gain found in matched 12/24 tests",
+  "started_at": "2026-12-13T05:45:09Z",
+  "monitoring": "User requested autonomous execution with milestone/error checks and final QA; preserve the existing running job.",
+  "render_finished_at": "2026-12-13T09:03:54Z"
+}

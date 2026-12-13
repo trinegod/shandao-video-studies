@@ -1,0 +1,39 @@
+{
+  "started_at": "2026-12-13T05:45:09+00:00",
+  "finished_at": "2026-12-13T09:03:54+00:00",
+  "server_job_wall_seconds": 11925.0,
+  "blender_elapsed_total_seconds": 11917.02,
+  "studies": [
+    {
+      "study": "02",
+      "frames": 288,
+      "blender_elapsed_seconds": 1157.76
+    },
+    {
+      "study": "03",
+      "frames": 288,
+      "blender_elapsed_seconds": 870.39
+    },
+    {
+      "study": "04",
+      "frames": 288,
+      "blender_elapsed_seconds": 810.35
+    },
+    {
+      "study": "05",
+      "frames": 288,
+      "blender_elapsed_seconds": 690.36
+    },
+    {
+      "study": "06",
+      "frames": 576,
+      "blender_elapsed_seconds": 8388.16
+    }
+  ],
+  "memory_peak_bytes": 5143089152,
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+  "cpu_threads": 6,
+  "samples": 12,
+  "blender": "4.5.17 LTS",
+  "new_frames": 1728
+}
