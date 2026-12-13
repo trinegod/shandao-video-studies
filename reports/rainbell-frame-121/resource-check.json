@@ -1,0 +1,14 @@
+{
+  "cpu_max": "600000 100000",
+  "memory_max_bytes": 25769803776,
+  "memory_swap_max_bytes": 0,
+  "pids_max": 512,
+  "account_memory_peak_before_bytes": 249200640,
+  "account_memory_peak_after_bytes": 1183670272,
+  "memory_oom_events_after": 0,
+  "memory_oom_kill_events_after": 0,
+  "active_blender_processes_before": 0,
+  "active_blender_processes_after": 0,
+  "cpu_model_reported": "AMD EPYC 7282 16-Core Processor",
+  "note": "Account-wide cgroup high-water mark, not isolated process RSS. Read-only checks; no limits changed."
+}

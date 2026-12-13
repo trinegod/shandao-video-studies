@@ -1,0 +1,24 @@
+{
+  "blender": "4.5.17 LTS",
+  "backend": "CPU",
+  "frames": [
+    {
+      "frame": 121,
+      "seconds": 12.636,
+      "bytes": 6233367,
+      "sha256": "d784c932e1ac2b5882afd94c2158c63c7e26fe1fbb1af1caf8463b74e266b2df"
+    }
+  ],
+  "mode": "sample",
+  "threads": 6,
+  "source_sha256": "a46380f5b3a3db4175434080c7d162d21620e8ca3f5c800e6ec7c1cb8610c67f",
+  "device": "CPU",
+  "packed_images": 6,
+  "samples": 12,
+  "scene_device": "CPU",
+  "dimensions": [
+    1080,
+    1920
+  ],
+  "wall_seconds": 13.541
+}
